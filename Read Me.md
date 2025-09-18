@@ -1,6 +1,6 @@
 # CFD Simulation of Fluid Flow Around a Cylinder/Foil (ANSYS Fluent Project)  
 
-📌 Project Overview  
+## 📌 Project Overview  
 This project investigates the simulation of airflow around a cylinder/airfoil using Computational Fluid Dynamics (CFD) with ANSYS Fluent.  
 The study covers the complete CFD workflow, including geometry modeling, meshing, solver setup, turbulence modeling, and post-processing.  
 
