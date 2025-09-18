@@ -1,0 +1,10 @@
+# family_boco file written by ICEM CFD by Kourosh on Mon Aug 11 11:12:53 PM Iran Standard Time 2025
+## solver Ansys Fluent
+"INLET"
+"OUTLET"
+"CYL"
+"WALL"
+"SURFACE_BODY_1_1"
+"FLUID"
+"FLUID" "color" 12109100
+

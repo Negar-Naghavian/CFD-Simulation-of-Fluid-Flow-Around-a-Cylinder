@@ -1,0 +1,51 @@
+
+"C:/Program Files/ANSYS Inc/v231/icemcfd/win64_amd/icemcfd/output-interfaces/fluent6.exe" -dom "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.uns" -bin -b "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.fbc" -dim2d "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.msh"
+
+
+ Running FLUENT Interface 23.1
+
+ Creating a Fluent 2D mesh.
+ Computing connectivity for 6812 cells.
+ Creating cell sections for 6812 cells.
+ Checking mesh:
+          interior faces : 13412
+          interior walls : 0
+          boundary faces : 424
+ Creating face section for 13836 faces.
+
+ FLUENT V6 input file written (file: C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.msh) 
+ ... done
+
+"C:/Program Files/ANSYS Inc/v231/icemcfd/win64_amd/icemcfd/output-interfaces/fluent6.exe" -dom "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.uns" -bin -b "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.fbc" -dim2d "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.msh"
+
+
+ Running FLUENT Interface 23.1
+
+ Creating a Fluent 2D mesh.
+ Computing connectivity for 7472 cells.
+ Creating cell sections for 7472 cells.
+ Checking mesh:
+          interior faces : 14712
+          interior walls : 0
+          boundary faces : 464
+ Creating face section for 15176 faces.
+
+ FLUENT V6 input file written (file: C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.msh) 
+ ... done
+
+"C:/Program Files/ANSYS Inc/v231/icemcfd/win64_amd/icemcfd/output-interfaces/fluent6.exe" -dom "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.uns" -bin -b "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.fbc" -dim2d "C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.msh"
+
+
+ Running FLUENT Interface 23.1
+
+ Creating a Fluent 2D mesh.
+ Computing connectivity for 11902 cells.
+ Creating cell sections for 11902 cells.
+ Checking mesh:
+          interior faces : 23502
+          interior walls : 0
+          boundary faces : 604
+ Creating face section for 24106 faces.
+
+ FLUENT V6 input file written (file: C:/Users/Kourosh/Desktop/mehdi/ff_files/dp0/ICM-1/ICEMCFD/ICM-1.msh) 
+ ... done
